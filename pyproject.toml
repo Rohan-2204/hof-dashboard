@@ -1,0 +1,16 @@
+[project]
+name = "hof"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "streamlit>=1.58.0",
+    "streamlit-extras>=1.6.0",
+    "streamlit-image-select>=0.6.0",
+    "matplotlib>=3.10.9",
+    "plotly>=6.7.0",
+    "geopandas>=1.1.4",
+    "st-gsheets-connection>=0.1.0",
+]
